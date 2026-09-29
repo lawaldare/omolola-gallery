@@ -1,0 +1,10 @@
+<div class="grid-wrapper">
+  <app-thiings-grid [gridSize]="gridSize" [itemTemplate]="cellTemplate"> </app-thiings-grid>
+</div>
+
+<ng-template #cellTemplate let-item>
+  @let omololaItem = images()[item.gridIndex % images().length];
+  <div class="cell" (click)="onCellClick(item, omololaItem)">
+    <img [src]="'assets/omolola/' + omololaItem" alt="" />
+  </div>
+</ng-template>
