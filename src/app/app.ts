@@ -17,7 +17,7 @@ import { Pane } from 'tweakpane';
 export class App implements OnInit {
   private readonly modal = inject(NzModalService);
   protected readonly gridSize = 100;
-  private readonly imagesCount = signal(38);
+  private readonly imagesCount = signal(68);
   protected readonly images = computed(() => {
     const count = this.imagesCount();
     return Array.from({ length: count }, (_, i) => `${i + 1}.jpg`);
